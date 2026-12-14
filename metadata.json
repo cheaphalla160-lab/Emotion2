@@ -1,0 +1,6 @@
+{
+  "name": "Emotion Sky Catch",
+  "description": "An interactive classroom English vocabulary game where students catch 15 falling emotion words (happy, scared, angry, sad, sleepy) with cheerful music, voice pronunciation, and a class leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
